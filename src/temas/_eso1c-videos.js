@@ -102,7 +102,7 @@ module.exports = {
   medB2: ["oepcUWE4rIQ", "Tipos de música en la publicidad", "Musikawa", 42266],
   creV: ["FJ7YwLip6BQ", "Cómo hacer tu propia canción (sin saber música)", "Gemma Pérez Ortega", 933999, "cómo componer una canción"],
   creB: ["0PMOOYSW1tw", "Percusión corporal", "María José Sánchez Parra", 10202936],
-  creB2: ["h2HlZmtgAQA", "Cómo tocar flauta dulce desde cero", "Jorge Mendoza", 2556904],
+  creB2: ["OUdhiSGdQ40", "CÓMO TOCAR FLAUTA DULCE desde cero | Curso Flauta Dulce Clase #1 | Notas Sol, La y Si", "DP - Music Academy", 636639],
   calV: ["nOGAXgJWdoo", "Calentamiento en actividad física", "Cursos Multimedia UAEH", 465481, "calentamiento general educación física"],
   calB: ["5aAkskctYGY", "Calentamiento articular de todo el cuerpo en 3 minutos", "ACTIVO Body", 1528710],
   calB2: ["RqMQDPzgriY", "Calentamiento físico antes de hacer ejercicio", "Pino Profesor", 289982],
