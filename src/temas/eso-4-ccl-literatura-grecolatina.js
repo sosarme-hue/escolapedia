@@ -71,7 +71,7 @@ module.exports = libro({
         ["el coro", "Orchestra", ["espacio circular", "con altar"], "var(--sun)"],
         ["los actores", "Skené", ["edificio de fondo", "y vestuario"], "var(--red)"],
       ]),
-      vid("j1ULXVp75Ow", "El TEATRO GRIEGO: su historia, cómo eran los teatros…", "Astraway", 97934)],
+      vid("wLALPOmM1F0", "Cuál es el origen del teatro", "TICMAS Educación", 163394)],
     ["5.6 La tragedia griega",
       P("La <mark>tragedia</mark> representa el conflicto de un héroe o una heroína con su destino, con los dioses o con las leyes, que termina de forma desgraciada. Sus personajes son reyes y héroes de los mitos, y su lenguaje es elevado.",
         "Según Aristóteles, la tragedia debía provocar en el público <b>compasión</b> y <b>temor</b>, y con ello producir la <b>catarsis</b>, una purificación de esas emociones. El héroe trágico no es malvado, sino que comete un <b>error</b> (<i>hamartía</i>), a menudo por <b>hybris</b> (soberbia), que lo lleva a la ruina. Una tragedia se estructura en un prólogo, la entrada del coro (párodo), varios episodios separados por cantos del coro (estásimos) y el éxodo final. El <b>coro</b>, formado por doce o quince personas, comenta la acción y representa la voz de la comunidad.",

@@ -109,7 +109,7 @@ module.exports = {
   conV: ["nIQJo2VacII", "¿Qué son las capacidades físicas?", "Astraway", 212564, "capacidades físicas básicas"],
   conB: ["EjRb_hT9BWE", "Qué son las capacidades físicas", "Educación y Deporte", 280196],
   conB2: ["KYnU1GZNvsU", "Pulsaciones normales por edad", "Medicina Clara", 474388],
-  habV: ["u9-mrzrNHNo", "¿Qué son las habilidades motrices básicas?", "Astraway", 90466, "habilidades motrices básicas"],
+  habV: ["y6YQhbubZjg", "Introducción a las Habilidades Motrices", "EFIDES PLAY", 86173, "habilidades motrices básicas"],
   habB: ["1TcMR-lNkN0", "Habilidades motrices básicas: desplazamientos, giros y manipulación", "Lezama Sports TV", 163517],
   habB2: ["MLL5r7-XqUQ", "9 juegos de lanzamientos por equipos", "Educación Física Para Todos", 241750],
   altV: ["4_wa4b8vjbI", "¿Qué es el colpbol?", "JMO JOSE", 151765, "deportes alternativos educación física"],

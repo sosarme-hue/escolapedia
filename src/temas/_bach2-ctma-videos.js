@@ -22,7 +22,7 @@ module.exports = {
   "rc-b": { id: "pCSmwPB0hdw", canal: "GENIAL", vistas: 3661367, q: "cómo se forma un huracán" },
   "rc-c": { id: "dZa0qHMy0YM", canal: "DW Español", vistas: 60564, q: "sequía en España" },
   "eco-a": { id: "giUa4dPSo8I", canal: "Astraway", vistas: 774176, q: "qué es un ecosistema" },
-  "eco-b": { id: "SfhoO3-DgPo", canal: "Astraway", vistas: 484733, q: "cadenas y redes tróficas" },
+  "eco-b": { id: "UMrU2peVKcU", canal: "𝗖𝘂𝗹𝘁𝘂𝗿𝗶𝗖𝗜𝗘𝗡𝗖𝗜𝗔", vistas: 283564, q: "cadenas y redes tróficas" },
   "eco-c": { id: "aFx9TWA5Xwk", canal: "unProfesor", vistas: 299093, q: "flujo de energía en los ecosistemas" },
   "eco-d": { id: "rC8TwL49RFA", canal: "Let'stute", vistas: 468126, q: "pirámides ecológicas" },
   "cic-a": { id: "7SgQA9j5W-c", canal: "unProfesor", vistas: 313361, q: "ciclo del carbono" },

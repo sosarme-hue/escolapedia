@@ -135,7 +135,7 @@ module.exports = libro({
   revisado: "2026-11-13",
 }, {
   videos: [
-    ["1.3", L.vid("4IQpf1urNgc", "¿Qué son los géneros periodísticos? Clasificación y ejemplos", "Astraway", 77986)],
+    ["1.3", L.vid("YmdlbJKysec", "✅LOS TEXTOS PERIODISTICOS | 📰 Estructura, Tipos, Ejemplos, Función.", "Profesora·com", 69390)],
     ["3.1", L.vid("Cq74uTITEzI", "El texto publicitario", "Evolucional", 153854)],
   ],
   ejemplos: [

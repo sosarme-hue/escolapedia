@@ -119,6 +119,8 @@ def js(x):
 
 
 def sustituir(viejo, nuevo, vistas=0):
+    if subprocess.run(["grep", "-rqF", "--", nuevo, SRC]).returncode == 0:
+        sys.exit(f"{nuevo} ya se usa en otra parte de la web: elige otro")
     est, meta = oembed(nuevo)
     if est != 200:
         sys.exit(f"{nuevo} no se puede insertar ({est})")
